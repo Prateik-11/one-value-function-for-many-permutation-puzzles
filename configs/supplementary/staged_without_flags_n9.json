@@ -1,0 +1,28 @@
+{
+  "backend": "staged",
+  "pool": "n9_moves",
+  "test_sets": 100,
+  "updates": 20000,
+  "settings": {
+    "batch": 4096,
+    "lr": 0.0005,
+    "scramble_cap": 50,
+    "seed": 0,
+    "log_every": 500,
+    "table_chunk": 16,
+    "proj_chunk": 64,
+    "diag_per_set": 400,
+    "diag_walk": 30,
+    "stage_flags": false
+  },
+  "baseline": "outputs/classification_n9/fourier_exact_ce_4x/model.pt",
+  "baseline_classes": 40,
+  "per_set": 50,
+  "widths": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ]
+}

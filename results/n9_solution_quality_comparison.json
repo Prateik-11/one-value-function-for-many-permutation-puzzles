@@ -1,0 +1,90 @@
+{
+  "1": {
+    "common_solved": 130,
+    "mean_length_difference": -0.1076923076923077,
+    "mse": {
+      "count": 1000,
+      "solved": 192,
+      "optimal": 88,
+      "ratio_mean": 1.1877819994547936,
+      "ratio_median": 1.1213235294117647,
+      "ratio_count": 192,
+      "excess_mean": 1.5885416666666667
+    },
+    "hl_lipschitz": {
+      "count": 1000,
+      "solved": 236,
+      "optimal": 97,
+      "ratio_mean": 1.1957958355204117,
+      "ratio_median": 1.125,
+      "ratio_count": 236,
+      "excess_mean": 1.7330508474576272
+    }
+  },
+  "16": {
+    "common_solved": 857,
+    "mean_length_difference": -0.004667444574095682,
+    "mse": {
+      "count": 1000,
+      "solved": 876,
+      "optimal": 577,
+      "ratio_mean": 1.0916209329736726,
+      "ratio_median": 1.0,
+      "ratio_count": 876,
+      "excess_mean": 0.7671232876712328
+    },
+    "hl_lipschitz": {
+      "count": 1000,
+      "solved": 885,
+      "optimal": 590,
+      "ratio_mean": 1.0890538181216147,
+      "ratio_median": 1.0,
+      "ratio_count": 885,
+      "excess_mean": 0.7762711864406779
+    }
+  },
+  "64": {
+    "common_solved": 958,
+    "mean_length_difference": 0.019832985386221295,
+    "mse": {
+      "count": 1000,
+      "solved": 967,
+      "optimal": 839,
+      "ratio_mean": 1.0247654276092746,
+      "ratio_median": 1.0,
+      "ratio_count": 967,
+      "excess_mean": 0.22543950361944157
+    },
+    "hl_lipschitz": {
+      "count": 1000,
+      "solved": 966,
+      "optimal": 839,
+      "ratio_mean": 1.0277314674053806,
+      "ratio_median": 1.0,
+      "ratio_count": 966,
+      "excess_mean": 0.2474120082815735
+    }
+  },
+  "256": {
+    "common_solved": 990,
+    "mean_length_difference": -0.007070707070707071,
+    "mse": {
+      "count": 1000,
+      "solved": 993,
+      "optimal": 961,
+      "ratio_mean": 1.0058380860495664,
+      "ratio_median": 1.0,
+      "ratio_count": 993,
+      "excess_mean": 0.06143001007049345
+    },
+    "hl_lipschitz": {
+      "count": 1000,
+      "solved": 995,
+      "optimal": 961,
+      "ratio_mean": 1.0053726786892616,
+      "ratio_median": 1.0,
+      "ratio_count": 995,
+      "excess_mean": 0.05829145728643216
+    }
+  }
+}

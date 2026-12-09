@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this software."
+title: "One Value Function for Many Permutation Puzzles"
+type: software
+authors:
+  - family-names: Kozik
+    given-names: Alex
+  - family-names: Sinha
+    given-names: Prateik
+version: 0.1.0

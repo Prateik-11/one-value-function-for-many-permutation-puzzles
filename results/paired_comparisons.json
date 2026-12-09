@@ -1,0 +1,52 @@
+{
+  "fresh_scalar_minus_hl_gauss_lipschitz": {
+    "difference_pp": -2.3,
+    "interval95_pp": [
+      -4.0512500000000005,
+      -0.5499999999999999
+    ]
+  },
+  "fresh_mse_minus_hl_gauss_lipschitz": {
+    "difference_pp": -9.4,
+    "interval95_pp": [
+      -11.851250000000002,
+      -7.15
+    ]
+  },
+  "fresh_hard_continuation_minus_base": {
+    "difference_pp": -0.45000000000000007,
+    "interval95_pp": [
+      -1.5000000000000002,
+      0.5000000000000001
+    ]
+  },
+  "fresh_uniform_continuation_minus_base": {
+    "difference_pp": -0.3000000000000002,
+    "interval95_pp": [
+      -1.4,
+      0.8
+    ]
+  },
+  "fresh_relnet_minus_hl_gauss_lipschitz": {
+    "difference_pp": -16.9,
+    "interval95_pp": [
+      -19.85,
+      -14.000000000000002
+    ]
+  },
+  "fresh_transformer_minus_hl_gauss_lipschitz": {
+    "difference_pp": -76.39999999999999,
+    "interval95_pp": [
+      -79.6,
+      -73.14875
+    ]
+  },
+  "hard_subset_targeted_minus_control": {
+    "difference_pp": -1.5747844320924207e-16,
+    "interval95_pp": [
+      -1.9858156028368792,
+      1.9858156028368796
+    ]
+  },
+  "loss_interaction_difference_in_differences_pp": -2.533333333333333
+}

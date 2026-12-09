@@ -1,0 +1,14 @@
+{
+  "fresh.json.gz": "3ab3a2a8e50d9af298b81d0b606fe491dd9937f81e461d0a1beb87d82a1a341e",
+  "development.json.gz": "1ec259598d07608820c4434c622e7f10d080d0db2660e9f74ba987fbd474206d",
+  "n9_moves.json.gz": "67f6818d9859cc015033c22c158bd40a851a2d82e0b39e4da6eebeb4525058a8",
+  "n16_moves.json.gz": "3a05dc80c7ce66092146ef85e8844fa2bc9daba018dd0e2018b26122a317db26",
+  "scaling_validation.json.gz": "4807e10b490d93f3865398d48698791f7a73444085dc49b6d83ea9289887c995",
+  "scaling_test.json.gz": "5c96f86bca0510481cbe2ff2ddda6bf76ed2bbdd239ae6c06b09db35186dc8a3",
+  "n9_development.json.gz": "9f5456e84368934f4874aaf90670103eb7901a7e5ce15860d5b172f091cabde9",
+  "n7_moves.json.gz": "bcc940dc5bfc2f245e413570366cfcfe0a2026d775edebe74c1a3ea97250c952",
+  "n9_cycle_moves.json.gz": "48cd6016ec7ea93d7d4118b43e4fce73f8eca922f687b6fb71d1ef0f1cfb7d3a",
+  "n8_support3.json.gz": "f31a1854e9d80dcec00a64e8740f9fe384b5ade4ba058bea7a803bc7c163afd7",
+  "n8_support8.json.gz": "3d89cc7551815635cfc43cd2483ba37f6d99ecf6ba20873ade09b2e7a7d694f5",
+  "memorization_n9.json.gz": "182a39fd1deb0f08c9e5ef47849db613a02a048807cfb56504c45f197f59eea6"
+}

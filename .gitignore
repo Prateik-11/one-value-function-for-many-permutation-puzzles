@@ -1,0 +1,15 @@
+/.venv
+/data
+/outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
+
+# Published model files are tracked; generated checkpoints elsewhere stay ignored.
+!/weights/**

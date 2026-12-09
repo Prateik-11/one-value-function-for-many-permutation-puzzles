@@ -1,0 +1,30 @@
+{
+  "samples": 128,
+  "lengths": [
+    1,
+    2,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    50
+  ],
+  "seed": 20261128,
+  "value_chunk": 2048,
+  "models": {
+    "fourier_scalar": {
+      "config": "configs/fourier_scalar.json",
+      "weights": "weights/fourier_scalar.pt"
+    },
+    "fourier_mse": {
+      "config": "configs/fourier_mse.json",
+      "weights": "weights/fourier_mse.pt"
+    },
+    "fourier_hl_gauss_lipschitz": {
+      "config": "configs/fourier_hl_gauss_lipschitz.json",
+      "weights": "weights/fourier_hl_gauss_lipschitz.pt"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "backend": "small",
+  "pool": "n8_support8",
+  "training_sets": 20000,
+  "analyze_training_sets": 200,
+  "config": {
+    "variant": "relational",
+    "n": 8,
+    "steps": 20000,
+    "batch": 4096,
+    "lr": 0.0005,
+    "target_every": 100,
+    "hidden": 1024,
+    "layers": 3,
+    "move_dim": 256,
+    "rel_dim": 128,
+    "rel_layers": 4,
+    "rel_heads": 4,
+    "scramble_mult": 2.0,
+    "scramble_cap": 50,
+    "eval_every": 2500,
+    "eval_sets": 30,
+    "seed": 0,
+    "lr_decay": false,
+    "weight_decay": 0.0,
+    "amp": true,
+    "targets": "davi"
+  }
+}

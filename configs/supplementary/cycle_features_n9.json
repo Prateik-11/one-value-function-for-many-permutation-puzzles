@@ -1,0 +1,47 @@
+{
+  "backend": "cycle",
+  "pool": "n9_cycle_moves",
+  "test_sets": 100,
+  "runs": [
+    {
+      "arm": "fourier_exact_ce_cyc",
+      "updates": 5000,
+      "settings": {
+        "batch": 4096,
+        "lr": 0.0005,
+        "target_every": 100,
+        "uniform_frac": 0.5,
+        "scramble_cap": 50,
+        "seed": 0,
+        "n_seen": 20,
+        "per_shell_state": 20,
+        "per_shell_search": 2,
+        "uniform_per_set": 10,
+        "widths": [
+          1,
+          4,
+          16,
+          64,
+          256
+        ],
+        "seen_widths": [
+          1,
+          16
+        ],
+        "log_every": 250,
+        "table_chunk": 16,
+        "rank_parents": 512,
+        "rank_weight": 1.0,
+        "rank_temp": 1.0,
+        "vi_slack": 0.5,
+        "adv_hidden": 128,
+        "num_classes": null,
+        "ce_decode": "mean",
+        "ce_extra_decodes": [
+          "mode"
+        ],
+        "ce_sigma": 0.0
+      }
+    }
+  ]
+}

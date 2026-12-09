@@ -1,0 +1,31 @@
+{
+  "model": "fourier",
+  "n": 16,
+  "recipe": "stable",
+  "seed": 1,
+  "updates": 20000,
+  "batch": 4096,
+  "microbatch": 512,
+  "value_chunk": 2048,
+  "training_sets": 20000,
+  "inverses": false,
+  "scale": 1,
+  "checkpoint_every": 100,
+  "log_every": 100,
+  "objective": {
+    "loss": "hlgauss",
+    "stable_targets": true,
+    "tau": 0.65,
+    "lipschitz": 0,
+    "rank": "none",
+    "rank_weight": 0.1,
+    "floor": false,
+    "distances": false,
+    "curriculum": "none",
+    "nonbacktracking": false,
+    "replay": false,
+    "scale": 1,
+    "directed": true,
+    "uniform_fraction": 0.5
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "lip_on_mse": {
+    "mean_difference_pp": 11.533333333333335,
+    "paired_seed_moveset_ci95_pp": [
+      8.0325,
+      15.133333333333333
+    ]
+  },
+  "lip_on_hl": {
+    "mean_difference_pp": 9.0,
+    "paired_seed_moveset_ci95_pp": [
+      5.266666666666667,
+      13.0
+    ]
+  },
+  "directed_lip_on_hl": {
+    "mean_difference_pp": -58.133333333333326,
+    "paired_seed_moveset_ci95_pp": [
+      -65.39999999999999,
+      -50.69750000000002
+    ]
+  },
+  "hl_lip_interaction": {
+    "mean_difference_pp": -2.533333333333333,
+    "paired_seed_moveset_ci95_pp": [
+      -6.534166666666668,
+      1.2
+    ]
+  },
+  "inverse_closure_effect_on_lip_gain": {
+    "mean_difference_pp": 67.13333333333334,
+    "paired_seed_moveset_ci95_pp": [
+      58.23333333333333,
+      75.53666666666666
+    ]
+  }
+}
